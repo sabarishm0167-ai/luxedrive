@@ -1,0 +1,361 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b0b0b;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  background: #111;
+}
+
+.logo {
+  font-size: 28px;
+  color: #d6ad60;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #d6ad60;
+}
+
+/* Hero */
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,0.9), rgba(0,0,0,0.25)),
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span,
+.cars-section h2 span,
+.about-section h2 span,
+.contact-section h2 span,
+.booking-section h2 span {
+  color: #d6ad60;
+}
+
+.hero p {
+  color: #ddd;
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.hero button,
+.car-card button,
+.contact-form button,
+.booking-form button {
+  padding: 14px 28px;
+  background: #d6ad60;
+  color: #111;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover,
+.car-card button:hover,
+.contact-form button:hover,
+.booking-form button:hover {
+  background: white;
+  transform: translateY(-2px);
+}
+
+/* Cars */
+.cars-section {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.cars-section h2,
+.about-section h2,
+.contact-section h2,
+.booking-section h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.section-subtitle {
+  color: #aaa;
+  margin-bottom: 45px;
+}
+
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.car-card {
+  background: #171717;
+  border: 1px solid #333;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+  padding-bottom: 25px;
+  transition: 0.3s;
+}
+
+.car-card:hover {
+  transform: translateY(-8px);
+  border-color: #d6ad60;
+}
+
+.car-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.car-card h3 {
+  font-size: 23px;
+  margin: 20px 20px 10px;
+}
+
+.car-card p {
+  color: #aaa;
+  margin: 0 20px 15px;
+}
+
+.car-card h4 {
+  color: #d6ad60;
+  font-size: 18px;
+  margin: 0 20px 20px;
+}
+
+.car-card button {
+  margin-left: 20px;
+}
+
+/* Booking */
+.booking-section {
+  padding: 90px 8%;
+  background: #141414;
+  text-align: center;
+}
+
+.booking-section > p,
+.contact-section > p {
+  color: #aaa;
+  margin-bottom: 35px;
+}
+
+.booking-form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+}
+
+.booking-form input,
+.booking-form select,
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 16px;
+  background: #171717;
+  border: 1px solid #444;
+  border-radius: 5px;
+  color: white;
+  font-size: 15px;
+}
+
+.booking-form label {
+  color: #d6ad60;
+  margin-bottom: -12px;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #d6ad60;
+}
+
+.booking-form button,
+.contact-form button {
+  padding: 16px;
+}
+
+/* About */
+.about-section {
+  padding: 90px 8%;
+  background: #141414;
+  text-align: center;
+}
+
+.about-content {
+  max-width: 900px;
+  margin: auto;
+}
+
+.about-content > p {
+  color: #aaa;
+  font-size: 17px;
+  line-height: 1.8;
+  margin: 25px auto 45px;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.about-stats h3 {
+  color: #d6ad60;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.about-stats p {
+  color: #aaa;
+}
+
+/* Contact */
+.contact-section {
+  padding: 90px 8%;
+  text-align: center;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  font-family: Arial, sans-serif;
+}
+
+/* Footer */
+.footer {
+  padding: 35px 8%;
+  background: #111;
+  text-align: center;
+  border-top: 1px solid #333;
+}
+
+.footer h3 {
+  color: #d6ad60;
+  font-size: 25px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.footer p {
+  color: #999;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .car-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 5%;
+  }
+
+  .nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    min-height: 70vh;
+    padding: 40px 6%;
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .car-grid,
+  .about-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .cars-section h2,
+  .about-section h2,
+  .contact-section h2,
+  .booking-section h2 {
+    font-size: 30px;
+  }
+
+  .cars-section,
+  .about-section,
+  .contact-section,
+  .booking-section {
+    padding: 65px 6%;
+  }
+}
